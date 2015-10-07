@@ -1,3 +1,7 @@
+I contenuti iniziali si trovano in [questa cartella](https://drive.google.com/drive/u/0/folders/0Bzp5_Nr0sKLIM0dGcF9va3lCYTA)
+
+---------
+
 Il presente documento definisce i contenuti (dati e testi) di partenza e lo schema di progetto.
 
 #####Premessa#####
