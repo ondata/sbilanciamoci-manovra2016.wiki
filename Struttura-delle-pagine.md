@@ -10,12 +10,12 @@ Qui è descritta la struttura del progetto, di 10 pagine complessive.
 
 L'homepage ha la seguente struttura
 
-| Posizione | Descrizione |
-| ------------- | ------------- |
-| 1 | Intestazione (navbar) |
-| 2 | Splash introduttivo con immagine di bg + titolo  |
-| 3 | Fascia pulsanti 7 macrocategorie: cliccando su un pulsante si accede alla pagina di dettaglio della macrocategoria |
-| 4 | Fascia pulsanti per accedere agli approfondimenti (2) con pulsanti _Infografiche_ e _Contesto_. Cliccando sul singolo pulsante si accede alla pagina di dettaglio relativa |
+| Posizione | Descrizione | Stato |
+| ------------- | ------------- | ------------- | 
+| 1 | Intestazione (navbar) | ok |
+| 2 | Splash introduttivo con immagine di bg + titolo  | ok |
+| 3 | Fascia pulsanti 7 macrocategorie: cliccando su un pulsante si accede alla pagina di dettaglio della macrocategoria | ok |
+| 4 | Fascia pulsanti per accedere agli approfondimenti (2) con pulsanti _Infografiche_ e _Contesto_. Cliccando sul singolo pulsante si accede alla pagina di dettaglio relativa | ok |
 | 5 | Fascia con pulsante **Scarica il rapporto**: cliccando sul pulsante si scarica il rapporto in PDF |
 
 -------------------------------
