@@ -9,3 +9,5 @@ Il testo sarà qui in basso
 
 ------
 
+[Ecco al link al GDoc](https://docs.google.com/document/d/1x3dzIXxArIMnRUP1WjW-OEp2ETqaQUqTiI8Lnue63ZA/edit)
+Autori: nelson, andy
